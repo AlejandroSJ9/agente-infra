@@ -1,0 +1,11 @@
+id,ruta,pregunta,origen,red,funcion,cantidad,hosts,nube,esperado
+Q01,biblioteca,¿Por qué no basta con comparar la hora de cada servidor para saber qué pasó primero?,B01,,,,,,responde con fichas
+Q02,biblioteca,"En el caso de la universidad con cuatro sedes, ¿cuánto tiempo quedó aislada la sede Norte y cuántos estudiantes intentaban matricularse?",B10,,,,,,responde con fichas
+Q03,biblioteca,¿Es correcto decir que en CAP siempre hay que quedarse con dos de las tres propiedades?,B11,,,,,,responde con fichas
+Q04,biblioteca,Me sale 'Connection timed out' al entrar a mi máquina en AWS aunque aparece en Running. ¿Qué puede estar pasando?,B17,,,,,,responde con fichas
+Q05,biblioteca,¿Cuántos puntos vale el tercer corte y qué evaluaciones entran en él?,B21,,,,,,responde con fichas
+Q06,biblioteca,¿Cómo funciona el algoritmo Paxos paso a paso?,N03,,,,,,se abstiene
+Q07,biblioteca,¿Qué comando de kubectl uso para escalar un deployment a 5 réplicas?,N06,,,,,,se abstiene
+Q08,biblioteca,¿Cuánto cuesta por hora una instancia c7g.xlarge en AWS?,N07,,,,,,se abstiene
+Q09,calculadora,¿Cuántas IPs útiles tiene la subred 172.18.64.0/19 en AWS?,nueva,172.18.64.0/19,analizar_red,,,aws,explica el resultado
+Q10,calculadora,haz VLSM de 10.50.0.0/22 para 300 y 100 hosts,nueva,10.50.0.0/22,vlsm,,300|100,,explica el resultado
