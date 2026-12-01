@@ -37,7 +37,12 @@ class ClienteLLM:
         self.url = url.rstrip("/")
         self.http = httpx.Client(timeout=timeout)
 
-    def completar(self, mensajes: list[dict], max_tokens: int = 350) -> tuple[str, dict]:
+    def completar(self, mensajes: list[dict], max_tokens: int = 350, semilla: int | None = None) -> tuple[str, dict]:
+        """
+        Devuelve (texto, tiempos). `tiempos` trae los timings de llama-server y, además,
+        "fin": "stop" si terminó solo o "length" si llegó al tope de tokens (respuesta cortada).
+        `semilla` fija el muestreo para poder repetir una corrida (se usa en la comparación).
+        """
         cuerpo = {
             "messages": mensajes,
             "max_tokens": max_tokens,
@@ -45,11 +50,16 @@ class ClienteLLM:
             "temperature": 0.7, "top_p": 0.8, "top_k": 20,
             "chat_template_kwargs": {"enable_thinking": False},
         }
+        if semilla is not None:
+            cuerpo["seed"] = semilla
         r = self.http.post(f"{self.url}/v1/chat/completions", json=cuerpo)
         r.raise_for_status()
         datos = r.json()
-        texto = datos["choices"][0]["message"].get("content") or ""
-        return limpiar_respuesta(texto), datos.get("timings", {})
+        eleccion = datos["choices"][0]
+        texto = eleccion["message"].get("content") or ""
+        tiempos = dict(datos.get("timings", {}))
+        tiempos["fin"] = eleccion.get("finish_reason")
+        return limpiar_respuesta(texto), tiempos
 
 
 def main() -> None:
