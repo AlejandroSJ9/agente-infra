@@ -1,0 +1,524 @@
+{
+ "indice": "datos/indice",
+ "k": 4,
+ "preguntas": {
+  "Q01": {
+   "fichas": [
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:7:0",
+     "hash": "faa64de96b01",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 7,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 7 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "AUSENCIA DE RELOJ GLOBAL\nPor qué los relojes físicos no bastan\nDos problemas básicos explican por qué se necesitan relojes lógicos.\nDeriva: diferente velocidad\nCada reloj avanza a una velocidad ligeramente distinta. Aunque se\nsincronicen, vuelven a separarse con el tiempo.\nDesfase: diferente hora\nEn el mismo instante, dos nodos pueden mostrar horas diferentes.\nNTP reduce el error\nLa sincronización acerca los relojes, pero no los vuelve idénticos ni\nelimina por completo la incertidumbre.\nRelojes lógicos\nPermiten ordenar eventos según sus relaciones de causa y efecto, sin\ndepender de la hora física.\nConsecuencia: comparar únicamente la hora de dos nodos puede producir un orden incorrecto de los eventos.",
+     "palabras": 108,
+     "posicion": 1,
+     "similitud": 0.8485
+    },
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:11:0",
+     "hash": "80d618e37594",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 11,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 11 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "DESAFÍOS ESTRUCTURALES\nLos principales desafíos de distribuir\nConsistencia entre réplicas Datos\nOrdenar eventos sin reloj global Tiempo\nTolerar fallos parciales Resiliencia\nObservar y depurar el estado repartido Observabilidad\nDefender una superficie de ataque mayor Seguridad\nControlar el costo de operar a escala Costos\nEstos desafíos aparecen cuando tratamos la red como si fuera inmediata, confiable, gratuita y uniforme. El siguiente bloque revisa esas\nsuposiciones.",
+     "palabras": 64,
+     "posicion": 2,
+     "similitud": 0.8471
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:6:0",
+     "hash": "c9257a3b72b1",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 6,
+     "seccion": "5. Actividad 3: PACELC en operación normal",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 6 – 5. Actividad 3: PACELC en operación normal",
+     "texto": "• ¿Dónde usarían consistencia eventual y cómo comunicarían al usuario que el dato puede\nestar atrasado?\n• ¿Qué métrica permitiría comprobar que el compromiso elegido funciona?\n________________________________________________________________________________\n________________________________________________________________________________\n________________________________________________________________________________\n________________________________________________________________________________\n________________________________________________________________________________",
+     "palabras": 31,
+     "posicion": 3,
+     "similitud": 0.8441
+    },
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:8:0",
+     "hash": "23fe3295eeb4",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 8,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 8 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "CONCEPTOS DIFERENTES\nConcurrencia, paralelismo y distribución\nPueden aparecer juntos, pero no significan lo mismo.\nConcepto Qué significa Ejemplo sencillo\nConcurrencia Varias tareas progresan durante el mismo periodo. Un servidor alterna la atención de muchas solicitudes.\nParalelismo Varias operaciones ocurren físicamente al mismo tiempo. Dos núcleos procesan datos simultáneamente.\nDistribución Componentes separados se comunican por red. Servicios en varios servidores con fallos independientes.\nUn programa puede ser concurrente en un solo núcleo. También puede ejecutar tareas en paralelo dentro de una sola máquina. La distribución aparece cuando\nlos componentes están separados, se comunican por red y pueden fallar de forma independiente.",
+     "palabras": 100,
+     "posicion": 4,
+     "similitud": 0.8417
+    }
+   ]
+  },
+  "Q02": {
+   "fichas": [
+    {
+     "id": "taller_cap_pacelc_arquitecturas:2:1",
+     "hash": "80f539a34759",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 2,
+     "seccion": "2. Caso: CampusConecta",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 2 – 2. Caso: CampusConecta",
+     "texto": "Contenido de clase Descargar videos y guías Los archivos son grandes; conviene aprovechar copias locales y equipos conectados.\nProgreso de\nactividades Guardar avances y sincronizar El estudiante puede trabajar sin conexión; los conflictos deben ser visibles y recuperables.\nEvento de falla\n12:00: Durante la apertura de matrículas, la sede Norte pierde comunicación con el centro de\ndatos y con dos sedes. Sus servidores locales siguen funcionando. La partición dura 18 minutos.\n• En la sede Norte, 240 estudiantes intentan reservar asignaturas con cupos limitados.\n• La cartelera recibe tres avisos urgentes sobre cambio de salones.",
+     "palabras": 95,
+     "posicion": 1,
+     "similitud": 0.8704
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:7:0",
+     "hash": "0820838b4b8f",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 7,
+     "seccion": "6. Actividad 4: Diseño de la arquitectura",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 7 – 6. Actividad 4: Diseño de la arquitectura",
+     "texto": "6. Actividad 4: Diseño de la arquitectura\nA. Decisión por componente\nComponente Modelo elegido Ubicación / nodos Motivo Mecanismo ante falla\nIdentidad\nMatrícula\nCartelera\nContenido\nProgreso\nB. Diagrama obligatorio\nDibujen al menos: usuarios, sede Norte, otra sede, servicio central o coordinadores, almacenes\nde datos y enlaces de red. Marquen con una X el enlace que falla y con flechas el flujo que\ncontinúa.",
+     "palabras": 63,
+     "posicion": 2,
+     "similitud": 0.8422
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:2:0",
+     "hash": "6850f1739c55",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 2,
+     "seccion": "2. Caso: CampusConecta",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 2 – 2. Caso: CampusConecta",
+     "texto": "Modelos arquitectónicos\nModelo Rasgo principal Ventaja típica Riesgo típico\nCentralizada Control en un centro lógico. Gobierno y consistencia simples. Falla o cuello de botella central.\nDescentralizada Nodos autónomos coordinados. Resiliencia y autonomía local. Gobierno y conflictos complejos.\nP2P Pares actúan como clientes y servidores. Distribución de carga. Confianza y disponibilidad variable.\nHíbrida Combina control central y capacidades distribuidas/P2P. Modelo adaptado por función. Integración y sincronización complejas.\n2. Caso: CampusConecta\nUna universidad opera cuatro sedes en ciudades diferentes. Cada sede tiene conexión a\nInternet, pero dos de ellas sufren interrupciones de 5 a 30 minutos. La institución lanzará\nCampusConecta para integrar servicios académicos y distribución de contenido.\nServicio Operación principal Condición de negocio\nMatrícula Reservar y confirmar cupos Un cupo no puede asignarse a dos estudiantes. El cierre de matrícula tiene picos altos.\nCartelera\nacadémica Publicar y consultar avisos Debe seguir disponible; se toleran avisos atrasados hasta 5 minutos.\nIdentidad y acceso Autenticar y revocar permisos Una revocación de acceso debe aplicarse con rapidez en todas las sedes.\nContenido de clase Descargar videos y guías Los archivos son grandes; conviene aprovechar copias locales y equipos conectados.\nProgreso de\nactividades Guardar avances y sincronizar El estudiante puede trabajar sin conexión; los conflictos deben ser visibles y recuperables.\nEvento de falla",
+     "palabras": 208,
+     "posicion": 3,
+     "similitud": 0.833
+    },
+    {
+     "id": "presentacion_infraestructura_ti_2026:6:0",
+     "hash": "71332da01ae3",
+     "archivo": "presentacion_infraestructura_ti_2026.pdf",
+     "titulo": "Infraestructura de TI – Paquete didáctico (CT07052)",
+     "autor": "Universidad Católica de Colombia – Facultad de Ingeniería",
+     "anio": "2026",
+     "pagina": 6,
+     "seccion": null,
+     "cita": "Infraestructura de TI – Paquete didáctico (CT07052) (Universidad Católica de Colombia – Facultad de Ingeniería, 2026), pág. 6",
+     "texto": "04 RESULTADOS DE APRENDIZAJE\nLo que el estudiante será capaz de hacer\nAl finalizar la asignatura\nRA1\nAnaliza\nDiagnostica arquitecturas distribuidas aplicando\nconsistencia, tolerancia a fallos, escalabilidad y\ndescentralización.\nRA2\nDiseña\nEvalúa monolito modular vs servicios distribuidos y diseña\nintegraciones síncronas, asíncronas y orientadas a\neventos.\nRA3\nImplementa\nContenedores, Kubernetes, Helm, IaC y despliegues\nreproducibles sobre AWS.\nRA4\nOpera\nSoluciones distribuidas con observabilidad, SLO,\nincidentes, RTO/RPO, IAM y secretos.\nRA5\nJustifica\nModelos de nube y decisiones frente a negocio,\ncontinuidad, seguridad y costo (FinOps).\nRA6\nComunica\nDiagramas, ADRs y sustentaciones técnicas frente a\naudiencias técnicas y de negocio.",
+     "palabras": 98,
+     "posicion": 4,
+     "similitud": 0.815
+    }
+   ]
+  },
+  "Q03": {
+   "fichas": [
+    {
+     "id": "infografia_2_teorema_cap:0:0",
+     "hash": "79242b7f5372",
+     "archivo": "infografia_2_teorema_cap.md",
+     "titulo": "Teorema CAP (infografía 2/3)",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": null,
+     "seccion": "Teorema CAP (infografía 2/3) / C – Consistencia / A – Disponibilidad / P – Tolerancia a particiones / Durante una partición / Advertencia",
+     "cita": "Teorema CAP (infografía 2/3) (Solangie Paola Garavito, 2026) – Teorema CAP (infografía 2/3)",
+     "texto": "Teorema CAP (infografía 2/3):\nPregunta guía: ¿qué ocurre cuando la red se divide?\nC – Consistencia:\nCada lectura ve el último valor confirmado o falla.\nA – Disponibilidad:\nTodo nodo operativo responde, aunque el dato pueda estar atrasado.\nP – Tolerancia a particiones:\nEl sistema opera pese a la pérdida o el retraso de mensajes entre nodos.\nDurante una partición:\nSe prioriza C o A según la operación o el servicio.\n- CP: protege invariantes. Puede bloquear, rechazar o poner en espera.\n- AP: mantiene la respuesta. Puede aceptar divergencia y reconciliar después.\nAdvertencia:\nCAP no significa escoger siempre dos de tres. La partición no es una elección: es una falla que el diseño debe soportar.",
+     "palabras": 116,
+     "posicion": 1,
+     "similitud": 0.8535
+    },
+    {
+     "id": "infografia_3_decisiones_cap:0:0",
+     "hash": "1f86b3c8c715",
+     "archivo": "infografia_3_decisiones_cap.md",
+     "titulo": "Decisiones CAP durante una partición (infografía 3/3)",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": null,
+     "seccion": "Decisiones CAP durante una partición (infografía 3/3) / Árbol de decisión / Ejemplos por servicio / Comprobación de una decisión",
+     "cita": "Decisiones CAP durante una partición (infografía 3/3) (Solangie Paola Garavito, 2026) – Decisiones CAP durante una partición…",
+     "texto": "Decisiones CAP durante una partición (infografía 3/3):\nPregunta guía: ¿cómo elegir el comportamiento por servicio?\nÁrbol de decisión:\n1. ¿Existe pérdida de comunicación entre nodos?\n   - No: CAP no decide. Analice latencia y consistencia con PACELC.\n   - Sí: continúe con la pregunta 2.\n2. ¿La operación protege una invariante que no puede violarse?\n   - Sí: elija CP. Bloquear, rechazar o poner en espera.\n   - No: continúe con la pregunta 3.\n3. ¿El servicio debe seguir respondiendo con datos posiblemente atrasados?\n   - Sí: elija AP. Responder, versionar y reconciliar.\n   - No: elija CP. Degradar el servicio de forma segura.\nEjemplos por servicio:\n- Matrícula (CP): evitar la doble asignación de cupos.\n- Identidad (mixta): priorizar las revocaciones y limitar la vigencia.\n- Cartelera (AP): disponible aunque un aviso llegue tarde.\n- Contenido (AP): servir cachés y copias locales.\n- Progreso (AP): guardar localmente y sincronizar.\nComprobación de una decisión:\nToda decisión debe documentar: la decisión, el comportamiento visible para el usuario, el riesgo y la forma de recuperación.",
+     "palabras": 167,
+     "posicion": 2,
+     "similitud": 0.8511
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:3:0",
+     "hash": "f897501046ae",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 3,
+     "seccion": "3. Actividad 1: Activación y clasificación",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 3 – 3. Actividad 1: Activación y clasificación",
+     "texto": "• Seguridad revoca el acceso de una cuenta comprometida desde la sede Central.\n• Los estudiantes continúan descargando contenido y guardando avances.\nRestricciones del diseño\n• La solución debe justificar decisiones por servicio; no se acepta una única etiqueta CAP\npara toda la plataforma.\n• No se puede asumir una red perfecta ni sincronización instantánea.\n• Toda inconsistencia aceptada debe tener estrategia de detección y reconciliación.\n• El diseño debe indicar al menos un punto único de falla y cómo reducirlo.\n3. Actividad 1: Activación y clasificación\nA. Decisión rápida individual y consenso\nCada integrante responde primero sin consultar a su pareja. Luego comparan y redactan una\nrespuesta conjunta.\nAfirmación Integrante A Integrante B Respuesta conjunta y razón\nCAP significa que siempre se eligen\nexactamente dos propiedades. V/FV/F\nUna misma plataforma puede tomar\ndecisiones CAP distintas por servicio. V/FV/F\nPACELC también analiza la operación sin\nparticiones. V/FV/F\nDescentralizada y P2P son términos\nequivalentes. V/FV/F\nB. Clasifique los escenarios\nElijan el modelo dominante y escriban una evidencia observable. Puede existir más de una\nrespuesta defendible, pero debe justificarse.\nEscenario Modelo dominante Evidencia / criterio\n1. Todas las sedes consumen un único sistema\ninstitucional administrado desde el centro de datos.",
+     "palabras": 198,
+     "posicion": 3,
+     "similitud": 0.8486
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:1:0",
+     "hash": "ca4636914973",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 1,
+     "seccion": "1. Guía conceptual",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 1 – 1. Guía conceptual",
+     "texto": "TEOREMA CAP, MODELO PACELC Y ARQUITECTURAS CENTRALIZADA,\nDESCENTRALIZADA, PEER-TO-PEER E HÍBRIDA\nRegla de colaboración: ambos integrantes deben poder defender todas las decisiones.\n1. Guía conceptual\nIdea central: CAP analiza el comportamiento cuando existe una partición de red. PACELC amplía\nla decisión al funcionamiento normal, donde también aparece el compromiso entre latencia y\nconsistencia.\nCAP: qué se decide realmente\nPropiedad Significado operativo Pregunta para el diseño\nConsistencia (C) Toda lectura ve el último valor confirmado o falla. ¿Qué dato no puede divergir?\nDisponibilidad (A) Todo nodo operativo responde, aunque el dato pueda estar atrasado. ¿Qué operación debe responder siempre?\nTolerancia a\nparticiones (P)\nEl sistema opera pese a pérdida o retraso de mensajes\nentre nodos. Durante la división, ¿C o A?\nPrecisión: Durante una partición, la decisión es CP o AP por operación o servicio; no una\nselección permanente de «dos letras» para todo el sistema.\nPACELC\nSi hay partición (P), se elige entre disponibilidad (A) y consistencia (C); de lo\ncontrario (E, else), se elige entre menor latencia (L) y mayor consistencia (C).\nMomento Alternativas Evidencia que debe usar la pareja\nDurante la partición PA o PC Costo de rechazar frente al riesgo de aceptar divergencia.\nSin partición EL o EC Latencia, distancia y necesidad de una lectura actualizada.",
+     "palabras": 209,
+     "posicion": 4,
+     "similitud": 0.838
+    }
+   ]
+  },
+  "Q04": {
+   "fichas": [
+    {
+     "id": "lab1_guia_aws_ec2:9:0",
+     "hash": "57b6760b46b4",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 9,
+     "seccion": "2.7 Almacenamiento",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 9 – 2.7 Almacenamiento",
+     "texto": "aws ec2 describe-vpcs --filters \"Name=is-default,Values=true\" --query\n\"Vpcs[0].CidrBlock\" --output text\nLa salida esperada es 172.31.0.0/16. Usa ese valor en todas las reglas de seguridad de este\nlaboratorio.\nSecurity Group para Windows (RDP)\nEl Security Group controla qué puertos están abiertos. Para Windows necesitamos abrir el\npuerto 3389 (RDP):\nPor defecto al crear una instancia Windows siempre se crea este puerto+\nSino esta creado, hay que crearlo\n1. Selecciona Create security group.\n2. Nombre: sg-windows-rdp.\n3. Descripción: Acceso RDP para VM Windows del laboratorio.\n4. Agrega una regla de entrada: Type = RDP, Source type = My IP. AWS detectará tu IP\npública y solo permitirá conexiones desde ella.\nAdvertencia operativa. Source = My IP fija la IP pública que tienes en este momento. Si\ncambias de red (casa, universidad, datos móviles) o tu ISP rota la IP, la regla deja de\nfuncionar y obtendrás Connection timed out aunque la instancia esté Running. Para\nactualizar tu IP ejecuta: curl -s https://checkip.amazonaws.com y luego edita la regla del SG\ncon la nueva IP.\n2.7 Almacenamiento\nAWS propone 30 GiB de tipo gp3 (SSD de uso general), dentro del Free Tier (hasta 30 GiB\nmensuales).\n• Size: 30 GiB.\n• Volume type: gp3.\n• Delete on termination: activado (equivale a Eliminar con VM de Azure).\n2.8 Revisar y lanzar",
+     "palabras": 215,
+     "posicion": 1,
+     "similitud": 0.8627
+    },
+    {
+     "id": "lab1_guia_aws_ec2:19:0",
+     "hash": "d8f60b3ffbda",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 19,
+     "seccion": "4.5. Verificación de puertos para las conexiones",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 19 – 4.5. Verificación de puertos para las…",
+     "texto": "Y en la VM Linux\nLo mismo agregar nueva regla y debe quedar de esta forma\nAhora un paso más en el Windows, habilitar compartir impresoras y carpetas compartidas para\ntener acceso desde la vm linux\nAbrir Panel de Control",
+     "palabras": 40,
+     "posicion": 2,
+     "similitud": 0.8623
+    },
+    {
+     "id": "lab1_guia_aws_ec2:5:0",
+     "hash": "cc5bb1bccdae",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 5,
+     "seccion": "1.2 Primer ingreso a la consola",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 5 – 1.2 Primer ingreso a la consola",
+     "texto": "Ir a: https://git-scm.com/install/windows\nHay dos opciones el instalador completo o la versión portable, cualquiera sirve\nPara este caso usaremos la versión portable\nSe descarga y se descomprime por ejemplo en una carpeta temporal dentro de C:\\temp\n1.2 Primer ingreso a la consola\n1. Entra a https://console.aws.amazon.com y haz clic en Sign in to the Console.\n2. Inicia sesión como Root user con el correo y la contraseña que registraste.",
+     "palabras": 69,
+     "posicion": 3,
+     "similitud": 0.8563
+    },
+    {
+     "id": "lab1_guia_aws_ec2:14:0",
+     "hash": "d6c630648f27",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 14,
+     "seccion": "3.3 Descargar el archivo RDP",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 14 – 3.3 Descargar el archivo RDP",
+     "texto": "2. Aparecerá una advertencia: No se puede identificar al anunciante de esta conexión\nremota. Haz clic en Conectar.\n3. Escribe la contraseña descifrada y haz clic en Aceptar.\n4. Saldrá una advertencia sobre el certificado del equipo remoto. Haz clic en Sí para\ncontinuar.\n5. Después de unos segundos verás el escritorio de Windows Server 2022.",
+     "palabras": 56,
+     "posicion": 4,
+     "similitud": 0.8558
+    }
+   ]
+  },
+  "Q05": {
+   "fichas": [
+    {
+     "id": "presentacion_infraestructura_ti_2026:15:0",
+     "hash": "b06d6994a5b8",
+     "archivo": "presentacion_infraestructura_ti_2026.pdf",
+     "titulo": "Infraestructura de TI – Paquete didáctico (CT07052)",
+     "autor": "Universidad Católica de Colombia – Facultad de Ingeniería",
+     "anio": "2026",
+     "pagina": 15,
+     "seccion": null,
+     "cita": "Infraestructura de TI – Paquete didáctico (CT07052) (Universidad Católica de Colombia – Facultad de Ingeniería, 2026), pág. 15",
+     "texto": "06 INSTRUMENTOS POR CORTE\nSistema de evaluación\nDistribución de puntos por corte y módulo (100 puntos totales)\nCORTE 1 30 pts\nMódulos 1y2\n● Caso Sistema Inconsistente\n● Taller de fallos y replicación\n● Simulación de relojes lógicos\n● Quiz de fundamentos\n● Caso Coordinación sin reloj\n● Parcial práctico corte 1\nCORTE 2 30 pts\nMódulos 3y4\n● Caso Límites de 2PC\n● Sagas, outbox e idempotencia\n● Quiz comunicación distribuida\n● Taller decisión y contenedores\n● Caso Descomposición prematura\n● Parcial práctico corte 2\n● Avance 2 del proyecto integrador\nCORTE 3 40 pts\nMódulos 5y6+ integrador\n● Lab multi-contenedor\n● Lab AWS con IAM y costos\n● Taller IaC Terraform/OpenTofu\n● Caso SLO, RTO/RPO e incidentes\n● Quiz cloud y observabilidad\n● Proyecto final integrador AWS\n● Parcial práctico corte 3",
+     "palabras": 134,
+     "posicion": 1,
+     "similitud": 0.8399
+    },
+    {
+     "id": "presentacion_infraestructura_ti_2026:2:0",
+     "hash": "c0bb4553ee46",
+     "archivo": "presentacion_infraestructura_ti_2026.pdf",
+     "titulo": "Infraestructura de TI – Paquete didáctico (CT07052)",
+     "autor": "Universidad Católica de Colombia – Facultad de Ingeniería",
+     "anio": "2026",
+     "pagina": 2,
+     "seccion": null,
+     "cita": "Infraestructura de TI – Paquete didáctico (CT07052) (Universidad Católica de Colombia – Facultad de Ingeniería, 2026), pág. 2",
+     "texto": "GUÍA DEL ESTUDIANTE\nCómo navegar este documento\nSiete secciones que estructuran la asignatura\nInformación general\nCréditos, prerrequisitos y descripción de la asignatura\nRuta de aprendizaje\nSeis módulos organizados en tres cortes\nCompetencias y RA\nCompetencias del programa y resultados de aprendizaje\nMódulos 1a6\nContenidos, modelos de nube y evaluación por unidad\nProyecto integrador\nCaso por equipos con entregas incrementales\nSistema de evaluación\nInstrumentos por corte y ponderaciones\nBibliografía y recursos\nFuentes obligatorias, opcionales y software",
+     "palabras": 75,
+     "posicion": 2,
+     "similitud": 0.8325
+    },
+    {
+     "id": "presentacion_infraestructura_ti_2026:13:0",
+     "hash": "34a9fabf7589",
+     "archivo": "presentacion_infraestructura_ti_2026.pdf",
+     "titulo": "Infraestructura de TI – Paquete didáctico (CT07052)",
+     "autor": "Universidad Católica de Colombia – Facultad de Ingeniería",
+     "anio": "2026",
+     "pagina": 13,
+     "seccion": null,
+     "cita": "Infraestructura de TI – Paquete didáctico (CT07052) (Universidad Católica de Colombia – Facultad de Ingeniería, 2026), pág. 13",
+     "texto": "MÓDULO · UNIDAD TEMÁTICA 6\nOperación, observabilidad y escalamiento\nContenido y evaluación · CORTE 3\nCONTENIDOS\n● Métricas, logs y trazas correlacionadas con OpenTelemetry, Prometheus y Grafana.\n● Alertas accionables; SLI, SLO, SLA y presupuestos de error.\n● Escalamiento, balanceo, incidentes y postmortem; respaldo, RTO/RPO y pruebas de fallo.\n● IAM, secretos, mínimo privilegio, cadena de suministro y Zero Trust; cumplimiento aplicable.\n● FinOps: costo unitario, capacidad y desperdicio.\n● AIOps, infraestructura de IA y sostenibilidad solo como panorama.\nEVALUACIÓN DEL MÓDULO\nCORTE 3\nAPRENDIZAJE BASADO EN PROBLEMAS\nCaso Producción: SLO, RTO/RPO e incidentes\nAPRENDIZAJE POR COMPETENCIAS\nQuiz de cloud, observabilidad y escalamiento 5 pts\nAPRENDIZAJE COOPERATIVO\nProyecto final integrador en AWS\nAPRENDIZAJE POR COMPETENCIAS\nParcial práctico del tercer corte 20 pts",
+     "palabras": 122,
+     "posicion": 3,
+     "similitud": 0.828
+    },
+    {
+     "id": "presentacion_infraestructura_ti_2026:12:0",
+     "hash": "fdb23543f011",
+     "archivo": "presentacion_infraestructura_ti_2026.pdf",
+     "titulo": "Infraestructura de TI – Paquete didáctico (CT07052)",
+     "autor": "Universidad Católica de Colombia – Facultad de Ingeniería",
+     "anio": "2026",
+     "pagina": 12,
+     "seccion": null,
+     "cita": "Infraestructura de TI – Paquete didáctico (CT07052) (Universidad Católica de Colombia – Facultad de Ingeniería, 2026), pág. 12",
+     "texto": "MÓDULO · UNIDAD TEMÁTICA 5\nInfraestructura cloud native y automatización\nContenido y evaluación · CORTE 3\nCONTENIDOS\n● Servicios gestionados de cómputo, red, datos y almacenamiento en AWS.\n● Kubernetes: arquitectura, pods, deployments, services y autoscaling por métricas.\n● Empaquetado reproducible con Helm.\n● IaC con Terraform u OpenTofu: estado, plan, módulos e idempotencia.\n● CI/CD y GitOps con aprobación y rollback; Argo CD o Flux.\n● Platform engineering: autoservicio y rutas recomendadas.\n● FinOps: etiquetas, presupuestos y eliminación segura.\n● Panorama: IA/ML y sostenibilidad; no son prerrequisitos del curso.\nEVALUACIÓN DEL MÓDULO\nCORTE 3\nMOVIMIENTO MAKER\nLaboratorio multi-contenedor y hardening\nMOVIMIENTO MAKER\nLab AWS: VPC, EC2, ALB, IAM y costos\nAPRENDIZAJE COOPERATIVO\nTaller IaC con Terraform/OpenTofu",
+     "palabras": 117,
+     "posicion": 4,
+     "similitud": 0.8238
+    }
+   ]
+  },
+  "Q06": {
+   "fichas": [
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:5:0",
+     "hash": "857109eb7981",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 5,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 5 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "MODELO DE REFERENCIA\nNodos, canales y paso de mensajes\nLos nodos ejecutan tareas y se comunican mediante mensajes que tardan un tiempo variable.\nN1\nN2\nN3\ncanales (paso de mensajes)\nNo existe memoria ni reloj global. El software debe definir\ncómo ordenar mensajes, confirmar entregas y llegar a\nacuerdos.\nNadie ve todo el sistema al mismo tiempo\nCada nodo conoce su estado y los mensajes que recibe. La situación completa del sistema\nsolo puede reconstruirse de manera aproximada.\nLa relación causa-efecto sí puede seguirse\nSi un evento produce otro, sabemos que ocurrió antes. Para eventos independientes en\nnodos diferentes, el orden exacto puede ser incierto.\nGarantías por protocolo\nEl orden, la entrega y el acuerdo deben definirse mediante protocolos y reglas de\naplicación.",
+     "palabras": 123,
+     "posicion": 1,
+     "similitud": 0.8421
+    },
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:30:0",
+     "hash": "3820502c50d2",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 30,
+     "seccion": "BLOQUE 3 · MODELOS DE FALLO Modelos de fallo Tipos de fallo, relación entre causa y efecto, detección y supuestos sobre ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 30 – BLOQUE 3 · MODELOS DE FALLO Modelos de fallo…",
+     "texto": "SIGUIENTE PASO\nDe los fallos a la coordinación\nEstos fundamentos preparan los temas de orden, consistencia y consenso.\nUn sistema distribuido debe coordinar nodos sin memoria ni reloj global, comunicarse sobre una red imperfecta y continuar\nfrente a fallos parciales. Estos tres problemas explican la necesidad de protocolos de coordinación.\nRelojes lógicos\nPermiten ordenar eventos según sus relaciones de causa y efecto,\nsin depender de que los relojes físicos coincidan.\nTeorema CAP\nCuando una partición separa los nodos, el sistema debe priorizar\nconsistencia o disponibilidad. No puede garantizar ambas al\nmismo tiempo durante la partición.",
+     "palabras": 95,
+     "posicion": 2,
+     "similitud": 0.8316
+    },
+    {
+     "id": "lab1_guia_aws_ec2:10:0",
+     "hash": "8ed3d0685fed",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 10,
+     "seccion": "2.7 Almacenamiento",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 10 – 2.7 Almacenamiento",
+     "texto": "Nota. El estado pasará por Pending → Running. Una vez en Running con Status check:\n2/2 checks passed, la VM está lista. Para Windows, espera adicionalmente al menos 4\nminutos antes del Paso 3 para que el sistema genere la contraseña inicial.",
+     "palabras": 42,
+     "posicion": 3,
+     "similitud": 0.8247
+    },
+    {
+     "id": "taller_cap_pacelc_arquitecturas:5:0",
+     "hash": "6774db587974",
+     "archivo": "taller_cap_pacelc_arquitecturas.pdf",
+     "titulo": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 5,
+     "seccion": "5. Actividad 3: PACELC en operación normal",
+     "cita": "Teorema CAP, modelo PACELC y arquitecturas centralizada, descentralizada, peer-to-peer e híbrida (Solangie Paola Garavito, 2026), pág. 5 – 5. Actividad 3: PACELC en operación normal",
+     "texto": "Servicio Invariante ¿Qué se bloquea o degrada para protegerla?\nSecuencia de la partición\n• Indiquen qué operaciones continúan en la sede Norte.\n• Indiquen cuáles se rechazan, se ponen en espera o se ejecutan con datos potencialmente\ndesactualizados.\n• Expliquen qué ocurre cuando la conectividad regresa.\n• Identifiquen una decisión que cambiarían si la partición durara 6 horas.\n5. Actividad 3: PACELC en operación normal\nLa red vuelve a operar. Aun así, replicar datos entre ciudades introduce latencia. Clasifiquen la\npostura PACELC de cada servicio y sustentenla.\nServicio Si P: A/C Else: L/C Latencia objetivo propuesta Justificación\nMatrícula\nCartelera\nIdentidad\nContenido\nProgreso\nImportante: La latencia objetivo es una decisión de diseño de la pareja, no un dato del caso.\nDebe expresarse como supuesto y justificarse según la experiencia del usuario y el riesgo.\nPreguntas de contraste\n• ¿Qué servicio podría usar lecturas locales rápidas y confirmación posterior sin afectar una\ninvariante crítica?\n• ¿Qué servicio requiere coordinación entre réplicas antes de confirmar una escritura?",
+     "palabras": 164,
+     "posicion": 4,
+     "similitud": 0.8246
+    }
+   ]
+  },
+  "Q07": {
+   "fichas": [
+    {
+     "id": "biblioteca_infraestructura_ti:31:0",
+     "hash": "7a589d47b000",
+     "archivo": "biblioteca_infraestructura_ti.xlsx",
+     "titulo": "Biblioteca de Infraestructura de TI y Sistemas Distribuidos (catálogo bibliográfico)",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 31,
+     "seccion": "Cloud computing, virtualización y contenedores",
+     "cita": "Biblioteca de Infraestructura de TI y Sistemas Distribuidos (catálogo bibliográfico) (Solangie Paola Garavito, 2026), fila 31 – Cloud computing, virtualización y…",
+     "texto": "Título: Kubernetes: Administre la plataforma de despliegue de sus aplicaciones en contenedores\nAutores: Yannig Perré\nAño: 2023\nEdición: 2.ª ed.\nEditorial / Organismo: Ediciones ENI\nIdioma: Español\nNivel: Intermedio\nDescripción: Administración de Kubernetes: clústeres, despliegue, persistencia, replicación, red, seguridad, autoescalado, malla de servicios con Istio.\nPor qué importa (justificación): Una de las pocas obras en español orientada a administradores de sistemas que cubre operación real de Kubernetes; complementa a Burns et al. para el rol de operaciones.\nReferencia APA: Perré, Y. (2023). Kubernetes: Administre la plataforma de despliegue de sus aplicaciones en contenedores (2.ª ed.). Ediciones ENI.",
+     "palabras": 97,
+     "posicion": 1,
+     "similitud": 0.8572
+    },
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:11:0",
+     "hash": "80d618e37594",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 11,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 11 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "DESAFÍOS ESTRUCTURALES\nLos principales desafíos de distribuir\nConsistencia entre réplicas Datos\nOrdenar eventos sin reloj global Tiempo\nTolerar fallos parciales Resiliencia\nObservar y depurar el estado repartido Observabilidad\nDefender una superficie de ataque mayor Seguridad\nControlar el costo de operar a escala Costos\nEstos desafíos aparecen cuando tratamos la red como si fuera inmediata, confiable, gratuita y uniforme. El siguiente bloque revisa esas\nsuposiciones.",
+     "palabras": 64,
+     "posicion": 2,
+     "similitud": 0.8416
+    },
+    {
+     "id": "biblioteca_infraestructura_ti:23:0",
+     "hash": "e38cd2b0d657",
+     "archivo": "biblioteca_infraestructura_ti.xlsx",
+     "titulo": "Biblioteca de Infraestructura de TI y Sistemas Distribuidos (catálogo bibliográfico)",
+     "autor": "Solangie Paola Garavito",
+     "anio": "2026",
+     "pagina": 23,
+     "seccion": "Cloud computing, virtualización y contenedores",
+     "cita": "Biblioteca de Infraestructura de TI y Sistemas Distribuidos (catálogo bibliográfico) (Solangie Paola Garavito, 2026), fila 23 – Cloud computing, virtualización y…",
+     "texto": "Título: Kubernetes: Up and Running\nAutores: Brendan Burns; Joe Beda; Kelsey Hightower; Lachlan Evenson\nAño: 2022\nEdición: 3.ª ed.\nEditorial / Organismo: O'Reilly Media\nIdioma: Inglés\nNivel: Intermedio\nDescripción: Orquestación: Pods, Deployments, Services, RBAC, multiclúster.\nPor qué importa (justificación): Escrito por cocreadores de Kubernetes; texto introductorio estándar de la industria para la unidad de orquestación.\nReferencia APA: Burns, B., Beda, J., Hightower, K., & Evenson, L. (2022). Kubernetes: Up and Running (3rd ed.). O'Reilly Media.",
+     "palabras": 75,
+     "posicion": 3,
+     "similitud": 0.8399
+    },
+    {
+     "id": "unidad1_fundamentos_sistemas_distribuidos:10:0",
+     "hash": "0356e80f72ee",
+     "archivo": "unidad1_fundamentos_sistemas_distribuidos.pdf",
+     "titulo": "Fundamentos de los sistemas distribuidos – Módulo 1",
+     "autor": "Ing. Solangie Garavito",
+     "anio": "2026",
+     "pagina": 10,
+     "seccion": "BLOQUE 1 · DEFINICIÓN Qué es un sistema distribuido Concepto general, características, ventajas y desafíos principales. ",
+     "cita": "Fundamentos de los sistemas distribuidos – Módulo 1 (Ing. Solangie Garavito, 2026), pág. 10 – BLOQUE 1 · DEFINICIÓN Qué es un sistema…",
+     "texto": "VENTAJAS\nQué aporta la distribución cuando está bien diseñada\nEscalabilidad horizontal\nPermite aumentar capacidad agregando nodos.\nPara lograrlo, el trabajo y los datos deben poder\ndividirse sin depender demasiado de un estado\ncompartido.\nDisponibilidad por redundancia\nLas réplicas permiten continuar cuando un nodo\nfalla. Deben estar separadas y existir un\nmecanismo para dirigir el tráfico hacia una réplica\nsana.\nLatencia geográfica\nUbicar servicios y datos cerca de los usuarios\nreduce el tiempo de respuesta y mejora la\nexperiencia en diferentes regiones.\nCompartición y aislamiento\nLos nodos comparten servicios y datos, pero\ntambién pueden aislarse para impedir que un fallo\nafecte a todo el sistema.\nAutonomía organizacional\nDiferentes equipos pueden evolucionar\ncomponentes por separado si mantienen\ninterfaces claras, compatibles y estables.",
+     "palabras": 120,
+     "posicion": 4,
+     "similitud": 0.8381
+    }
+   ]
+  },
+  "Q08": {
+   "fichas": [
+    {
+     "id": "lab1_guia_aws_ec2:3:0",
+     "hash": "514176b06064",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 3,
+     "seccion": "1.1 Crear la cuenta gratuita",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 3 – 1.1 Crear la cuenta gratuita",
+     "texto": "Paso 1. Crear y preparar la cuenta de AWS\n1.1 Crear la cuenta gratuita\nDesde julio de 2025 AWS cambió su modelo gratuito. Las cuentas nuevas se registran bajo el\nFree Plan, que entrega USD 100 en créditos iniciales y hasta USD 100 adicionales\ncompletando actividades con servicios como Amazon EC2. Esto reemplaza al esquema\nhistórico de 750 horas/mes gratuitas: con el nuevo modelo, las horas de EC2 se descuentan de\nlos créditos.\nPasos para registrarse:\n1. Ingresa a https://aws.amazon.com/free y haz clic en Create a Free Account.\n2. Escribe un correo válido (puede ser el correo universitario) y un nombre para la cuenta,\npor ejemplo laboratorio-uni. Haz clic en Verify email address.\n3. Ingresa el código de verificación que llega al correo y define una contraseña segura.\n4. Selecciona el tipo de cuenta Personal y diligencia tus datos: nombre completo, número\nde teléfono, país (Colombia), dirección.",
+     "palabras": 147,
+     "posicion": 1,
+     "similitud": 0.8642
+    },
+    {
+     "id": "lab1_guia_aws_ec2:9:0",
+     "hash": "57b6760b46b4",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 9,
+     "seccion": "2.7 Almacenamiento",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 9 – 2.7 Almacenamiento",
+     "texto": "aws ec2 describe-vpcs --filters \"Name=is-default,Values=true\" --query\n\"Vpcs[0].CidrBlock\" --output text\nLa salida esperada es 172.31.0.0/16. Usa ese valor en todas las reglas de seguridad de este\nlaboratorio.\nSecurity Group para Windows (RDP)\nEl Security Group controla qué puertos están abiertos. Para Windows necesitamos abrir el\npuerto 3389 (RDP):\nPor defecto al crear una instancia Windows siempre se crea este puerto+\nSino esta creado, hay que crearlo\n1. Selecciona Create security group.\n2. Nombre: sg-windows-rdp.\n3. Descripción: Acceso RDP para VM Windows del laboratorio.\n4. Agrega una regla de entrada: Type = RDP, Source type = My IP. AWS detectará tu IP\npública y solo permitirá conexiones desde ella.\nAdvertencia operativa. Source = My IP fija la IP pública que tienes en este momento. Si\ncambias de red (casa, universidad, datos móviles) o tu ISP rota la IP, la regla deja de\nfuncionar y obtendrás Connection timed out aunque la instancia esté Running. Para\nactualizar tu IP ejecuta: curl -s https://checkip.amazonaws.com y luego edita la regla del SG\ncon la nueva IP.\n2.7 Almacenamiento\nAWS propone 30 GiB de tipo gp3 (SSD de uso general), dentro del Free Tier (hasta 30 GiB\nmensuales).\n• Size: 30 GiB.\n• Volume type: gp3.\n• Delete on termination: activado (equivale a Eliminar con VM de Azure).\n2.8 Revisar y lanzar",
+     "palabras": 215,
+     "posicion": 2,
+     "similitud": 0.864
+    },
+    {
+     "id": "lab1_guia_aws_ec2:9:1",
+     "hash": "f6e3957b02fc",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 9,
+     "seccion": "2.7 Almacenamiento",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 9 – 2.7 Almacenamiento",
+     "texto": "AWS propone 30 GiB de tipo gp3 (SSD de uso general), dentro del Free Tier (hasta 30 GiB\nmensuales).\n• Size: 30 GiB.\n• Volume type: gp3.\n• Delete on termination: activado (equivale a Eliminar con VM de Azure).\n2.8 Revisar y lanzar\nEn el panel derecho Summary verifica:\n• Tipo: t3.micro.\n• AMI: Windows Server 2022 Base.\n• Security group: sg-windows-rdp con RDP desde tu IP.\n• Almacenamiento: 30 GiB gp3.\nHaz clic en Launch instance. AWS confirmará con Success. Launch initiated. Haz clic en View\nall instances.",
+     "palabras": 89,
+     "posicion": 3,
+     "similitud": 0.8625
+    },
+    {
+     "id": "lab1_guia_aws_ec2:6:0",
+     "hash": "a6a211ab0c01",
+     "archivo": "lab1_guia_aws_ec2.pdf",
+     "titulo": "Guía AWS – Creación de máquinas virtuales (EC2)",
+     "autor": "Solangie Garavito",
+     "anio": "2026",
+     "pagina": 6,
+     "seccion": "1.3 Habilitar alertas de facturación",
+     "cita": "Guía AWS – Creación de máquinas virtuales (EC2) (Solangie Garavito, 2026), pág. 6 – 1.3 Habilitar alertas de facturación",
+     "texto": "3. En la esquina superior derecha, en el selector de región, elige US East (N. Virginia) —\nus-east-1.\nNota. us-east-1 es equivalente a East US 2 de Azure para efectos del taller. Importante:\nus-east-1 también es la región donde residen las métricas de facturación (Billing), lo cual\nserá relevante en el Paso 6 al crear la alarma de costos.\n1.3 Habilitar alertas de facturación\n1. En la barra superior haz clic en el nombre de tu cuenta (esquina superior derecha) y\nselecciona Billing and Cost Management.\n2. En el menú lateral elige Billing preferences.\n3. Activa las casillas Receive AWS Free Tier alerts y Receive CloudWatch billing alerts.\n4. Guarda los cambios. Las métricas tardan hasta 24 horas en aparecer en CloudWatch.\n1.4 Buscar el servicio EC2\nEn AWS, las máquinas virtuales se crean dentro del servicio EC2 (Elastic Compute Cloud). En\nla barra superior de búsqueda escribe EC2 y selecciona el servicio. Esta será la pantalla\nprincipal donde trabajaremos todo el laboratorio.",
+     "palabras": 163,
+     "posicion": 4,
+     "similitud": 0.8623
+    }
+   ]
+  },
+  "Q09": {
+   "resultado": "📊 Resultado exacto (calculadora)\nRed: 172.18.64.0/19  |  Máscara: 255.255.224.0 (/19)\nHosts útiles: 8187  |  Rango: 172.18.64.4 – 172.18.95.254\nBroadcast: 172.18.95.255  |  Tipo: privada (RFC 1918)\nNota: AWS reserva 5 direcciones por subred: las 4 primeras (red, router de la VPC, DNS y uso futuro) y la última.\n⚠️ La IP consultada es una de las direcciones que la nube reserva: no se puede asignar a una instancia."
+  },
+  "Q10": {
+   "resultado": "📊 Resultado exacto (calculadora)\nRed: 10.50.0.0/22\n• 300 hosts → 10.50.0.0/23 (510 útiles, 10.50.0.1 – 10.50.1.254)\n• 100 hosts → 10.50.2.0/25 (126 útiles, 10.50.2.1 – 10.50.2.126)\nUsadas: 640 direcciones  |  Libres: 384"
+  }
+ }
+}
