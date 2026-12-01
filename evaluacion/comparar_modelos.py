@@ -266,21 +266,30 @@ def cmd_puntuar(salida: Path, commit: str) -> None:
         L.append(f"| {c} · {NOMBRES[c]} | {sum(aa)}/{len(aa)} ({sum(aa)/len(aa):.0%}) | {sum(bb)}/{len(bb)} ({sum(bb)/len(bb):.0%}) | {b_} | {c_} | {es(p_, 3)} |")
 
     L += ["\n## Latencia del modelo (lectura + escritura, ms)\n",
-          "| Modelo | Promedio de las 10 preguntas | Mediana | p95 | Tokens escritos (promedio) |", "|---|---|---|---|---|"]
+          "La columna **primera vez** usa solo la semilla 1: es la primera vez que el modelo ve cada prompt, "
+          "como le pasa a un estudiante. Las semillas 2 y 3 repiten el mismo prompt y llama.cpp reutiliza la lectura ya hecha, "
+          "por eso se reportan aparte.\n",
+          "| Modelo | Primera vez: promedio de las 10 preguntas | Primera vez: mediana | Primera vez: p95 | "
+          "Con lectura reutilizada (promedio de las 30) | Tokens escritos (promedio) |", "|---|---|---|---|---|---|"]
     for e in ("base", "ajustado"):
         filas = corridas[e]
-        tot = [(f["lectura_ms"] or 0) + (f["escritura_ms"] or 0) for f in filas]
-        por_q = [statistics.mean((f["lectura_ms"] or 0) + (f["escritura_ms"] or 0) for f in filas if f["id"] == p["id"]) for p in preguntas]
-        L.append(f"| {e} | {es(statistics.mean(por_q))} | {es(statistics.median(tot))} | {es(percentil(tot, .95))} | "
-                 f"{statistics.mean(f['tokens_escritura'] or 0 for f in filas):.0f} |")
+        def total(f): return (f["lectura_ms"] or 0) + (f["escritura_ms"] or 0)
+        primera = [total(f) for f in filas if f["semilla"] == SEMILLAS[0]]
+        L.append(f"| {e} | {es(statistics.mean(primera))} | {es(statistics.median(primera))} | {es(percentil(primera, .95))} | "
+                 f"{es(statistics.mean(total(f) for f in filas))} | {statistics.mean(f['tokens_escritura'] or 0 for f in filas):.0f} |")
     agente = leer_jsonl(salida / "latencia_agente.jsonl")
     if agente:
-        L.append(f"\nExtremo a extremo con el agente completo (recepcionista incluida, modelo ajustado): "
+        L.append(f"\nExtremo a extremo con el agente completo (recepcionista incluida, modelo ajustado, medido tras reiniciar llm): "
                  f"promedio {es(statistics.mean(a['total_ms'] for a in agente))} ms sobre {len(agente)} preguntas "
                  f"([`latencia_agente.jsonl`](latencia_agente.jsonl)).")
     L += ["\n**VPS:** AWS EC2 c7g.xlarge · 4 vCPU ARM Graviton3 (Neoverse-V1) · 8 GiB · sin GPU · Ubuntu 24.04 · "
           "llama.cpp b9603 (`GGML_NATIVE=ON`, `-t 4 -c 4096`) · modelos Q4_K_M.\n",
-          "## Desviaciones respecto al criterio\n", "Ninguna (completar si las hay).\n"]
+          "## Desviaciones respecto al criterio\n",
+          "- **Latencia.** El criterio (sección 8) pedía el promedio sobre las respuestas, pero llama.cpp reutiliza la lectura "
+          "del prompt cuando se repite: en las semillas 2 y 3 la lectura bajó de 11–19 s a unos 67 ms. Ese promedio subestima la "
+          "latencia real, así que se reporta como latencia principal la de la semilla 1 (primera vez de cada prompt) y la latencia "
+          "extremo a extremo se volvió a medir tras reiniciar el servidor del modelo. Los puntajes de calidad no cambian: la reutilización "
+          "solo afecta la velocidad.\n"]
     (salida / "COMPARACION.md").write_text("\n".join(L), encoding="utf-8")
     print("\n".join(L))
 
