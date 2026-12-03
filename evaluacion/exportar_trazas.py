@@ -3,7 +3,7 @@ Convierte trazas del agente (datos/trazas/*.jsonl) en un documento legible para 
 
 Uso:
     python -m evaluacion.exportar_trazas trazas_paso_a.jsonl trazas_paso_b.jsonl \
-        --notas evaluacion/trazas/notas.csv --salida evaluacion/trazas
+        --notas evaluacion/trazas/notas.csv --analisis evaluacion/trazas/analisis.md --salida evaluacion/trazas
 
 Escribe:
     <salida>/trazas.jsonl  -> las trazas originales, sin tocar, en el orden recibido
@@ -11,6 +11,7 @@ Escribe:
 
 notas.csv (opcional) tiene columnas id,veredicto,comentario. "id" es el id de la traza;
 "veredicto" es correcta | incorrecta | corregida. Sirve para marcar la decisión mala y su corrección.
+analisis.md (opcional) se inserta después del resumen: explicación escrita a mano de la corrección.
 """
 
 from __future__ import annotations
@@ -73,10 +74,10 @@ def resumen(trazas: list[dict], notas: dict[str, dict]) -> list[str]:
 
 def seccion(i: int, t: dict, nota: dict | None) -> list[str]:
     d, tiempos = t.get("decision", {}), t.get("tiempos", {})
-    out = [f"## {i}. {t.get('pregunta', '')}", "",
+    out = [f"### {i}. {t.get('pregunta', '')}", "",
            f"- **Traza:** `{t.get('id')}` · {t.get('fecha', '')} · canal {t.get('canal', '')}",
            f"- **Decisión:** {_ruta(d)} (origen: {d.get('origen', '')}"
-           + (f", confianza {d['confianza']:.2f}" if d.get("confianza") is not None else "")
+           + (f", confianza {d['confianza']:.2f}".replace(".", ",") if d.get("confianza") is not None else "")
            + f") — razón: {d.get('razon', '')}"]
     if d.get("red"):
         datos = [f"red {d['red']}"] + [f"{k} {d[k]}" for k in ("cantidad", "hosts", "nube") if d.get(k)]
@@ -107,7 +108,7 @@ def seccion(i: int, t: dict, nota: dict | None) -> list[str]:
     return out
 
 
-def exportar(archivos: list[Path], salida: Path, notas: Path | None = None) -> Path:
+def exportar(archivos: list[Path], salida: Path, notas: Path | None = None, analisis: Path | None = None) -> Path:
     trazas = leer_trazas(archivos)
     marcas = leer_notas(notas)
     salida.mkdir(parents=True, exist_ok=True)
@@ -118,6 +119,9 @@ def exportar(archivos: list[Path], salida: Path, notas: Path | None = None) -> P
           f"{len(trazas)} conversaciones reales por Telegram, exportadas desde `datos/trazas/` con "
           "`python -m evaluacion.exportar_trazas`. Las trazas originales están en `trazas.jsonl`.", "",
           "## Resumen", "", *resumen(trazas, marcas), ""]
+    if analisis and analisis.exists():
+        md += [analisis.read_text(encoding="utf-8").strip(), ""]
+    md += ["## Conversaciones", ""]
     for i, t in enumerate(trazas, 1):
         md += seccion(i, t, marcas.get(t.get("id")))
     destino = salida / "TRAZAS.md"
@@ -129,9 +133,10 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("archivos", nargs="+", type=Path, help="archivos .jsonl de trazas, en orden")
     p.add_argument("--notas", type=Path, default=None)
+    p.add_argument("--analisis", type=Path, default=None)
     p.add_argument("--salida", type=Path, default=Path("evaluacion/trazas"))
     a = p.parse_args()
-    print(exportar(a.archivos, a.salida, a.notas))
+    print(exportar(a.archivos, a.salida, a.notas, a.analisis))
 
 
 if __name__ == "__main__":

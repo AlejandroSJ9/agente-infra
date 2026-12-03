@@ -31,7 +31,10 @@ def test_exportar_md_y_jsonl(tmp_path):
     a = _escribir(tmp_path / "a.jsonl", [TRAZA_CALC, TRAZA_BIB])
     notas = tmp_path / "notas.csv"
     notas.write_text("id,veredicto,comentario\na1,incorrecta,debió ir a biblioteca\n", encoding="utf-8")
-    md = exportar([a], tmp_path / "salida", notas).read_text(encoding="utf-8")
+    analisis = tmp_path / "analisis.md"
+    analisis.write_text("## Decisión incorrecta y corrección\n\ntexto", encoding="utf-8")
+    md = exportar([a], tmp_path / "salida", notas, analisis).read_text(encoding="utf-8")
+    assert md.index("## Decisión incorrecta") < md.index("## Conversaciones") < md.index("### 1. Divide")
     assert "| 1 | Divide 10.0.0.0/24 en 2 | calculadora · dividir_en_subredes | regla | — | 13,1 s | incorrecta |" in md
     assert "¿Qué es CAP? \\| x" in md                       # el | no rompe la tabla
     assert "Unidad 1, pág. 3 — similitud 0.881" in md

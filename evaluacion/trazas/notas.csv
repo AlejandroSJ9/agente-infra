@@ -1,0 +1,11 @@
+id,veredicto,comentario
+44e581d77275,correcta,"Saludo con pregunta sobre el asistente: no lo atrapa la regla de saludo (el mensaje no es solo un saludo), así que decide el recepcionista por API."
+1c061aba44e2,correcta,"Ruta y fichas correctas (infografía CAP en el puesto 1). Error de redacción: escribe «CP (Consistencia+Disponibilidad)» y «AP (Disponibilidad+Tolerancia a particiones)»; CP es consistencia más tolerancia a particiones y AP es disponibilidad más tolerancia a particiones."
+e29e4d5d31e3,correcta,"Ruta y fichas correctas; cita la infografía 1 y su advertencia descentralizada ≠ P2P."
+ca60ee7dc350,correcta,"Ruta correcta, búsqueda débil: tres filas del catálogo quedaron arriba y la página del NIST SP 800-207 (en inglés) quedó en el puesto 4. El modelo respondió solo con el catálogo y dijo no tener la definición. Es la brecha entre idiomas (pregunta en español, documento en inglés) ya documentada; no se corrige en esta entrega."
+fe760a5c274c,correcta,"Regla de calculadora (0 ms). El bloque exacto de la calculadora es correcto; la redacción añade una justificación inexacta («dos bits de la dirección de clase B») y omite la línea de fuentes."
+42661d4bc3b2,correcta,"Regla de VLSM con las tres cantidades extraídas; redacción y bloque exacto coinciden."
+98077c13ab8b,correcta,"Fuera de tema: respuesta fija del bot, sin modelo redactor (1,5 s en total)."
+2e50571081b4,correcta,"Abstención correcta: las fichas no tienen el precio por hora y el modelo lo dice en vez de inventarlo."
+fba65c738d18,incorrecta,"La regla final de decidir_por_reglas mandó a la calculadora cualquier red con prefijo. La pregunta es de diagnóstico, no de cálculo: debió ir a la biblioteca (regla ICMP de la guía del laboratorio, pág. 18). La respuesta dio consejos sin fundamento."
+e7494eaec07c,corregida,"Misma pregunta tras el commit 76301cb: la regla ya no decide, el recepcionista elige biblioteca (confianza 0,95) y la guía del laboratorio pág. 18 queda en el puesto 1. La respuesta indica agregar la regla ICMP."
