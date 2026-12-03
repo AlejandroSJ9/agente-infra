@@ -1,0 +1,11 @@
+id,tipo,pregunta,fuentes_validas,nota
+E01,concepto_traducido,¿Cómo se escoge un nuevo líder en Raft cuando el actual deja de responder?,ongaro_raft_extended_2014.md#5|ongaro_raft_extended_2014.md#6,Sección 5.2 Leader election
+E02,concepto_traducido,¿Cuáles son los principios básicos de una arquitectura de confianza cero?,nist_sp800_207_zero_trust.md#15|nist_sp800_207_zero_trust.md#16,"Sección 2.1 Tenets of Zero Trust (en inglés: tenets, no principles)"
+E03,concepto_traducido,¿Cuáles son las características esenciales de la computación en la nube según el NIST?,nist_sp800_145_cloud.md#6,Trampa léxica: la unidad 1 tiene 'cinco características fundamentales' de los sistemas distribuidos
+E04,concepto_traducido,¿Qué modelos de despliegue de nube define el NIST?,nist_sp800_145_cloud.md#7,"Nube privada, comunitaria, pública e híbrida"
+E05,concepto_traducido,¿Por qué conviene que un servidor consuma energía en proporción a su carga de trabajo?,barroso_datacenter_as_a_computer_3ed.md#130|barroso_datacenter_as_a_computer_3ed.md#131|barroso_datacenter_as_a_computer_3ed.md#132|barroso_datacenter_as_a_computer_3ed.md#133,Sección 5.3 Energy-proportional computing
+E06,concepto_traducido,¿Para qué sirve el sistema de alimentación ininterrumpida en un centro de datos?,barroso_datacenter_as_a_computer_3ed.md#100,"Sección 4.2.1 UPS (la pregunta no usa la sigla)"
+E07,concepto_traducido,¿Por qué las peticiones más lentas importan tanto en servicios con miles de servidores?,barroso_datacenter_as_a_computer_3ed.md#58|barroso_datacenter_as_a_computer_3ed.md#59|barroso_datacenter_as_a_computer_3ed.md#182,"Latencia de cola (tail latency), sin nombrarla"
+E08,concepto_traducido,¿Cómo cambia Raft los servidores que forman el clúster sin detener el servicio?,ongaro_raft_extended_2014.md#10|ongaro_raft_extended_2014.md#11,Sección 6 Cluster membership changes
+E09,concepto_traducido,¿Qué componentes deciden y aplican el acceso en una arquitectura de confianza cero?,nist_sp800_207_zero_trust.md#18|nist_sp800_207_zero_trust.md#19,"Sección 3: policy engine, policy administrator, policy enforcement point"
+E10,concepto_traducido,¿Cómo evita Raft que el registro de operaciones crezca sin límite?,ongaro_raft_extended_2014.md#11|ongaro_raft_extended_2014.md#12,Sección 7 Log compaction (snapshots)
