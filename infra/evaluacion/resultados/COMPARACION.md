@@ -37,15 +37,17 @@ Ajustado mejor en 10, base mejor en 0, empates 0. p bilateral = 0,002 (α = 0,05
 
 ## Latencia del modelo (lectura + escritura, ms)
 
-| Modelo | Promedio de las 10 preguntas | Mediana | p95 | Tokens escritos (promedio) |
-|---|---|---|---|---|
-| base | 21.079 | 19.328 | 33.837 | 402 |
-| ajustado | 13.288 | 11.554 | 24.091 | 222 |
+La columna **primera vez** usa solo la semilla 1: es la primera vez que el modelo ve cada prompt, como le pasa a un estudiante. Las semillas 2 y 3 repiten el mismo prompt y llama.cpp reutiliza la lectura ya hecha, por eso se reportan aparte.
 
-Extremo a extremo con el agente completo (recepcionista incluida, modelo ajustado): promedio 13.064 ms sobre 10 preguntas ([`latencia_agente.jsonl`](latencia_agente.jsonl)).
+| Modelo | Primera vez: promedio de las 10 preguntas | Primera vez: mediana | Primera vez: p95 | Con lectura reutilizada (promedio de las 30) | Tokens escritos (promedio) |
+|---|---|---|---|---|---|
+| base | 28.871 | 30.174 | 36.929 | 21.078 | 402 |
+| ajustado | 20.412 | 20.188 | 26.154 | 13.257 | 222 |
+
+Extremo a extremo con el agente completo (recepcionista incluida, modelo ajustado, medido tras reiniciar llm): promedio 22.590 ms sobre 10 preguntas ([`latencia_agente.jsonl`](latencia_agente.jsonl)).
 
 **VPS:** AWS EC2 c7g.xlarge · 4 vCPU ARM Graviton3 (Neoverse-V1) · 8 GiB · sin GPU · Ubuntu 24.04 · llama.cpp b9603 (`GGML_NATIVE=ON`, `-t 4 -c 4096`) · modelos Q4_K_M.
 
 ## Desviaciones respecto al criterio
 
-Ninguna (completar si las hay).
+- **Latencia.** El criterio (sección 8) pedía el promedio sobre las respuestas, pero llama.cpp reutiliza la lectura del prompt cuando se repite: en las semillas 2 y 3 la lectura bajó de 11–19 s a unos 67 ms. Ese promedio subestima la latencia real, así que se reporta como latencia principal la de la semilla 1 (primera vez de cada prompt) y la latencia extremo a extremo se volvió a medir tras reiniciar el servidor del modelo. Los puntajes de calidad no cambian: la reutilización solo afecta la velocidad.
