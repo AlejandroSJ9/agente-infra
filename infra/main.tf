@@ -54,6 +54,10 @@ resource "aws_instance" "agente" {
   tags = {
     Name = "agente-infra"
   }
+   lifecycle {
+    prevent_destroy = true
+    ignore_changes  = [ami, user_data]
+  }
 }
 
 resource "aws_budgets_budget" "mensual" {
