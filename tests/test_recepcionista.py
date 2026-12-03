@@ -35,6 +35,19 @@ def test_sin_regla_va_al_modelo(pregunta):
     assert decidir_por_reglas(pregunta) is None
 
 
+@pytest.mark.parametrize("pregunta", [
+    "La IP 172.31.8.16/20 de mi instancia no responde al ping, ¿qué reviso?",   # traza de la decisión incorrecta
+    "no me conecta por SSH a 10.0.1.5/24, ¿qué falla?",
+])
+def test_red_con_problema_va_al_modelo(pregunta):
+    assert decidir_por_reglas(pregunta) is None
+
+
+def test_red_con_problema_y_calculo_sigue_en_calculadora():
+    d = decidir_por_reglas("el ping a 10.0.1.5/24 falla, ¿cuál es el rango de hosts?")
+    assert d.tipo == "calculadora" and d.funcion == "analizar_red"
+
+
 def test_extraer_red_no_confunde_dos_ips():
     assert extraer_red("de 10.0.0.1 a 10.0.0.5") is None       # 10.0.0.5 no es una máscara válida
 

@@ -82,6 +82,11 @@ def _numeros_fuera_de_la_red(texto: str) -> list[int]:
 
 _IP_SOLA = re.compile(rf"\b({_IP})\b")
 _PREGUNTA_TIPO_IP = re.compile(r"\b(p[uú]blica|privada|tipo|clase|loopback|apipa|cgnat)\b", re.IGNORECASE)
+# Una red con prefijo NO siempre pide un cálculo: "la IP 172.31.8.16/20 no responde al ping" es diagnóstico.
+_DIAGNOSTICO = re.compile(r"\b(no responde|no (?:me )?(?:conecta|deja|funciona|carga)|ping|icmp|ssh|timeout|"
+                          r"reviso|revisar|falla|grupo de seguridad|security group)\b", re.IGNORECASE)
+_PIDE_CALCULO = re.compile(r"\b(analiza\w*|calcul\w*|hosts?|m[aá]scara|broadcast|rango|subred(?:es)?|"
+                           r"direcci[oó]n de red|cu[aá]ntas?)\b", re.IGNORECASE)
 
 
 def decidir_por_reglas(pregunta: str) -> Decision | None:
@@ -109,6 +114,8 @@ def decidir_por_reglas(pregunta: str) -> Decision | None:
         cantidad = int(m.group(1)) if m else (numeros[0] if numeros else None)
         return Decision(tipo="calculadora", origen="regla", funcion="dividir_en_subredes", red=red,
                         cantidad=cantidad, nube=nube, razon="red + dividir en N subredes")
+    if _DIAGNOSTICO.search(texto) and not _PIDE_CALCULO.search(texto):
+        return None     # trae una red pero pregunta por un problema: que decida el recepcionista por API
     return Decision(tipo="calculadora", origen="regla", funcion="analizar_red", red=red, nube=nube,
                     razon="red IPv4 con prefijo o máscara")
 
